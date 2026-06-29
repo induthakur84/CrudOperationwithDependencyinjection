@@ -1,0 +1,6 @@
+@CrudOperationwithDependencyinjection_HostAddress = http://localhost:5181
+
+GET {{CrudOperationwithDependencyinjection_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
