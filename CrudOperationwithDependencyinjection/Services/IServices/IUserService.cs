@@ -1,4 +1,4 @@
-﻿using CrudOperationwithDependencyinjection.Entities;
+using CrudOperationwithDependencyinjection.Entities;
 using System.Net.Http.Headers;
 
 namespace CrudOperationwithDependencyinjection.Services.IServices
@@ -9,7 +9,7 @@ namespace CrudOperationwithDependencyinjection.Services.IServices
     // we are able to acheive multiple inheritance with the interface.
     public interface IUserService
     {
-        IEnumerable<Usersabc> GetAll();//userresponsedto --id , name , rollno
+        IEnumerable<Usersabc> GetAll(string? search, string? sortBy, bool isDescending, int pageNumber, int pageSize, out int totalCount);
         Usersabc GetbyId(int id);
         void Add(Usersabc user);    
         void Update(Usersabc user);
